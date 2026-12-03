@@ -4,12 +4,15 @@
 [![MariaDB](https://img.shields.io/badge/MariaDB-10%2B-1F305F.svg)](https://mariadb.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-00758F.svg)](https://www.mysql.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Stable-green.svg)](#)
+![Status](https://img.shields.io/badge/Status-Experimental-orange.svg)
 [![Baseline](https://img.shields.io/badge/Baseline-v4.0.81-orange.svg)](docs/VERSIONS.md)
 [![Security](https://img.shields.io/badge/Security-99%2F100-brightgreen.svg)](docs/SECURITY.md)
 
+> [!NOTE]
+> LAAS is an experimental project by the author of SLAED CMS: a website system built to modern standards.
+> The main project is [SLAED CMS](https://github.com/SLAED-CMS/SLAED).
+
 > [!TIP]
-> - Stable v4.0.81
 > - Latest Release v4.0.81
 > - Versions: [docs/VERSIONS.md](docs/VERSIONS.md)
 > - Contracts: [docs/CONTRACTS.md](docs/CONTRACTS.md)
