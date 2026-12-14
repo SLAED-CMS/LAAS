@@ -23,6 +23,9 @@ final class ReleaseNotesExtractor
                     break;
                 }
             }
+            if (preg_match('/^##\\s+(v\\S+)/', $line, $m) && $m[1] === $tag) {
+                return $this->extractHeadingSection($lines, $i);
+            }
         }
 
         if ($start === null) {
@@ -47,6 +50,27 @@ final class ReleaseNotesExtractor
             if (str_starts_with($raw, '  -')) {
                 $out[] = rtrim($raw);
                 continue;
+            }
+        }
+
+        return implode("\n", $out);
+    }
+
+    /**
+     * Section of a "## vX.Y.Z — Title" entry: up to the next entry of either format.
+     *
+     * @param list<string> $lines
+     */
+    private function extractHeadingSection(array $lines, int $start): string
+    {
+        $out = [rtrim($lines[$start])];
+        for ($i = $start + 1, $len = count($lines); $i < $len; $i++) {
+            $trim = trim($lines[$i]);
+            if (preg_match('/^##\\s/', $trim) || preg_match('/^-\\s*v[^:]+\\s*:/', $trim)) {
+                break;
+            }
+            if ($trim !== '') {
+                $out[] = rtrim($lines[$i]);
             }
         }
 

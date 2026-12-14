@@ -27,6 +27,47 @@ MD;
         $this->assertStringNotContainsString('v1.11.2', $notes);
     }
 
+    public function testExtractsHeadingSectionByTag(): void
+    {
+        $content = <<<MD
+# LAAS Versions
+
+## v4.0.105 — Pages: editor uploads hardening (2026-01-27)
+- Add toast UX for editor image uploads
+### Upgrade notes
+- Ensure media.upload permission is granted
+### Breaking changes (None)
+
+## v4.0.104 — Pages: Toast UI image upload (2026-01-27)
+- Wire Toast UI markdown image upload
+
+## v4.0.10 — Older entry (2026-01-20)
+- Must not match the tag v4.0.105 by prefix
+
+- v4.0.1: Old format
+  - First
+MD;
+
+        $extractor = new ReleaseNotesExtractor();
+        $notes = $extractor->extract($content, 'v4.0.105');
+
+        $this->assertNotNull($notes);
+        $this->assertStringStartsWith('## v4.0.105', $notes);
+        $this->assertStringContainsString('Add toast UX', $notes);
+        $this->assertStringContainsString('### Upgrade notes', $notes);
+        $this->assertStringContainsString('### Breaking changes (None)', $notes);
+        $this->assertStringNotContainsString('v4.0.104', $notes);
+
+        $older = $extractor->extract($content, 'v4.0.10');
+        $this->assertNotNull($older);
+        $this->assertStringContainsString('Must not match', $older);
+        $this->assertStringNotContainsString('Old format', $older);
+
+        $old = $extractor->extract($content, 'v4.0.1');
+        $this->assertNotNull($old);
+        $this->assertStringStartsWith('- v4.0.1: Old format', $old);
+    }
+
     public function testMissingTagReturnsNull(): void
     {
         $content = "- v1.0.0: Init\n  - First\n";
