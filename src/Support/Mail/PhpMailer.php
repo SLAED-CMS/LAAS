@@ -16,7 +16,7 @@ final class PhpMailer implements MailerInterface
         ?string $defaultFrom = null,
         ?LoggerInterface $logger = null
     ) {
-        $this->defaultFrom = $defaultFrom ?? 'noreply@laas-cms.org';
+        $this->defaultFrom = $defaultFrom ?? 'noreply@localhost';
         $this->logger = $logger ?? new NullLogger();
     }
 

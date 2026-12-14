@@ -73,14 +73,8 @@ We release security updates for the following versions of LAAS CMS:
 
 ### How to Report
 
-**Preferred Method:**
 - Use [GitHub Security Advisories](https://github.com/SLAED-CMS/LAAS/security/advisories/new)
 - This allows private disclosure and collaboration
-
-**Alternative Method:**
-- Email: **info@laas-cms.org**
-- Subject: `[SECURITY] Brief description`
-- Include: Detailed description, steps to reproduce, impact assessment
 
 ### What to Include
 
@@ -408,7 +402,6 @@ $resetRepo->deleteToken($token); // After successful reset
 
 Past security advisories are published at:
 - **GitHub:** [Security Advisories](https://github.com/SLAED-CMS/LAAS/security/advisories)
-- **Website:** https://laas-cms.org/security
 
 Subscribe to notifications to stay informed about security updates.
 
@@ -441,9 +434,7 @@ We follow a coordinated disclosure policy. After we've patched a vulnerability:
 
 ## Security Contact
 
-- **Email:** info@laas-cms.org
 - **GitHub:** [Security Advisories](https://github.com/SLAED-CMS/LAAS/security/advisories/new)
-- **Website:** https://laas-cms.org/security
 
 For general questions about security features, see [docs/SECURITY.md](docs/SECURITY.md).
 

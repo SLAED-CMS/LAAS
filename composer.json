@@ -2,11 +2,9 @@
   "name": "laas/laas",
   "description": "LAAS CMS core",
   "license": "MIT",
-  "homepage": "https://laas-cms.org",
   "authors": [
     {
-      "name": "Eduard Laas",
-      "homepage": "https://laas-cms.org"
+      "name": "Eduard Laas"
     }
   ],
   "type": "project",

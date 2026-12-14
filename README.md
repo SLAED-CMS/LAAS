@@ -26,7 +26,7 @@ LAAS CMS is a modular, security-first CMS built for PHP 8.4+ with Bootstrap 5 + 
 - **AI Assistant** — Proposal/plan workflows with human-in-the-loop (v4.0.0)
 - **Operations** — Health endpoint, backups, Redis sessions, performance budgets
 
-© Eduard Laas, 2005–2026 · MIT License · https://laas-cms.org
+© Eduard Laas, 2005–2026 · MIT License
 
 ---
 
@@ -275,5 +275,3 @@ MIT License — see [LICENSE](LICENSE)
 ## Author
 
 **Eduard Laas**
-- Website: https://laas-cms.org
-- Email: info@laas-cms.org
