@@ -37,7 +37,7 @@ final class GitHubProviderTest extends TestCase
             ];
         };
 
-        $provider = new GitHubChangelogProvider('org', 'repo', 'secret-token', $client);
+        $provider = new GitHubChangelogProvider('org', 'repo', 'secret-token', $client, 8, 'LAAS-CMS', $this->resolver());
         $page = $provider->fetchCommits('main', 5, 2, true);
 
         $this->assertStringContainsString('/repos/org/repo/commits', $captured['url']);
@@ -58,7 +58,7 @@ final class GitHubProviderTest extends TestCase
             ];
         };
 
-        $provider = new GitHubChangelogProvider('org', 'repo', 'supersecret', $client);
+        $provider = new GitHubChangelogProvider('org', 'repo', 'supersecret', $client, 8, 'LAAS-CMS', $this->resolver());
 
         try {
             $provider->fetchCommits('main', 1, 1, true);
@@ -66,5 +66,11 @@ final class GitHubProviderTest extends TestCase
         } catch (RuntimeException $e) {
             $this->assertStringNotContainsString('supersecret', $e->getMessage());
         }
+    }
+
+    /** Fixed public address, so the URL check does not ask the DNS of the machine */
+    private function resolver(): callable
+    {
+        return static fn(string $host): array => ['93.184.216.34'];
     }
 }
