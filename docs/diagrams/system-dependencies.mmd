@@ -1,5 +1,5 @@
 graph TB
-    %% LAAS CMS v4.0.81 - System Dependencies
+    %% LAAS CMS v4.0.105 - System Dependencies
     %% 7 Layers: Bootstrap Pipeline, Core Services, Security, Events, View/Assets, Application Services, Presentation
     %% DI Container: Lazy-loaded singletons, ~30 services
     %% External: FastRoute, Dotenv, Monolog, CommonMark, AWS SDK (optional)
@@ -7,7 +7,7 @@ graph TB
     %% Frontend: AssetManager, RenderAdapter, UI Tokens, ViewModels, Theme API v2
     %% Bootstrap: Security → Observability → Modules → Routing → View (opt-in via APP_BOOTSTRAPS_ENABLED)
     %% Events: SimpleEventDispatcher with RequestEvent/ResponseEvent (v4.0.58+)
-    %% Version: v4.0.81 (2026-01-22)
+    %% Version: v4.0.105 (2026-01-27)
 
     subgraph Bootstrap["Bootstrap Layer"]
         Index["public/index.php<br/>Entry Point"]

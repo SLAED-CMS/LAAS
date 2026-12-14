@@ -1,12 +1,12 @@
 graph TD
-    %% LAAS CMS v4.0.81 - Module Architecture
+    %% LAAS CMS v4.0.105 - Module Architecture
     %% 12 modules: System, Api, Admin, Users, Pages, Media, Menu, Changelog, DevTools, Demo, DemoBlog, DemoEnv
     %% Loading: Kernel scans modules/ -> reads config/modules.php -> includes routes.php
     %% Types: Core (required), Content (can disable), Admin (dev-only), Demo (examples)
     %% Security: 2FA/TOTP, Password Reset, Session Timeout, SSRF Protection
     %% Frontend: AssetManager, UI Tokens, ViewModels, Theme API v2
     %% Bootstrap: ModuleLifecycleInterface for takeover mode (opt-in)
-    %% Version: v4.0.81 (2026-01-22)
+    %% Version: v4.0.105 (2026-01-27)
 
     subgraph Core["Core Framework"]
         Kernel["Kernel<br/>Bootstrap & DI Container"]
