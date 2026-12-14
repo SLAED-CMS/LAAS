@@ -1,6 +1,6 @@
 # Changelog Module
 
-**Current version:** v4.0.81
+**Current version:** v4.0.105
 
 ## Overview
 - Provides a read-only changelog feed for commits
