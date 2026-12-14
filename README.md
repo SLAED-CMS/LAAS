@@ -13,7 +13,7 @@
 > The main project is [SLAED CMS](https://github.com/SLAED-CMS/SLAED).
 
 > [!TIP]
-> - Latest Release v4.0.81
+> - Current version v4.0.105, latest GitHub release [v4.0.20](https://github.com/SLAED-CMS/LAAS/releases/tag/v4.0.20)
 > - Versions: [docs/VERSIONS.md](docs/VERSIONS.md)
 > - Contracts: [docs/CONTRACTS.md](docs/CONTRACTS.md)
 
